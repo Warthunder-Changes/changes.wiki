@@ -1,5 +1,5 @@
 # Änderungsvorschläge
-Heute habe ich mir mal Zeit genommen einige Änderungsvorschläge zusammenzustellen. Gerne entweder per ]Discord-PN](https://discord.com/channels/@me/334055677867720716) oder über Github Ergänzungen oder Rückmeldungen dalassen.
+Heute habe ich mir mal Zeit genommen einige Änderungsvorschläge zusammenzustellen. Gerne entweder per [Discord-PN](https://discord.com/channels/@me/334055677867720716) oder über Github Ergänzungen oder Rückmeldungen dalassen.
 
 1. Maps
 Die Maps die auf echten Schauplätzen basieren sollten auch entsprechend nachgebaut werden. Dass jetzt je nach BR unterschiedliche Dinge auf den Maps zu finden sind ist da schonmal ein Schritt in die Richtige Richtung. Außerdem sollten mehr KI Ziele am Boden und in der Luft zu finden sein, dazu aber später mehr. Außerdem sind die aktuellen Maps nicht gut ausgenutzt oder zu klein. Klar, die Maps sind groß, aber der Bereich in dem sich Spieler meistens aufhalten ist doch eher beschränkt auf die Zentralen 4 Kästchen sowie die Wege vom Flugfeld dorthin und zurück. Das kann man durch mehr und besser Verteilte Ziele, wie später auch erwähnt deutlich verbessern.
